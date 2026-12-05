@@ -1,6 +1,6 @@
 # Neon Runner Deluxe Privacy Policy
 
-**Effective Date: February 7, 2026**
+**Effective Date: December 5, 2026**
 
 This privacy policy applies to the Neon Runner Deluxe app (hereby referred to as "Application") for mobile devices that was created by AKNESHIOS (hereby referred to as "Service Provider") as an Ad Supported service. This service is intended for use "AS IS".
 
@@ -14,6 +14,7 @@ When you download and use the Application, we automatically collect certain info
 
 - Your device's Internet Protocol address (IP address)
 - Device operating system and version
+- Device identifiers, including your device's advertising ID (on iOS, the advertising identifier is only accessed if you allow tracking)
 - The time and date of your visits to the Application
 - Time spent playing the Application
 - Game performance data (scores, distances achieved)
@@ -73,13 +74,18 @@ The Application utilizes third-party services that may collect information used 
 
 - [Google Play Services](https://www.google.com/policies/privacy/)
 - [AdMob (Google)](https://support.google.com/admob/answer/6128543)
-- [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-- [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+- [Firebase Authentication and Cloud Firestore (Google)](https://firebase.google.com/support/privacy/)
 - [Unity Ads](https://unity.com/legal/privacy-policy)
 
 ### Advertising
 
-The Application displays advertisements provided by AdMob and Unity Ads. These ad networks may collect and use data to serve personalized or non-personalized advertisements based on your preferences and app store settings.
+The Application displays advertisements provided by AdMob and Unity Ads. These ad networks may collect your device's advertising ID, IP address, ad interaction data and diagnostic data, and use it to serve personalized or non-personalized advertisements, measure ad performance and prevent fraud. You can reset or delete your advertising ID at any time in your device settings.
+
+### Consent in the EEA, UK and Switzerland (GDPR)
+
+If you are in the European Economic Area, the United Kingdom or Switzerland, the Application shows a consent form (Google's User Messaging Platform) before personalized ads are shown. You can choose whether to allow personalized ads, and change your choice at any time in the Application under **Settings → AD PRIVACY OPTIONS**.
+
+We store your game progress to provide the game service you requested, and process advertising data based on your consent where the law requires it. You have the right to access, correct, delete or receive a copy of your data, to object to processing, and to lodge a complaint with your local data protection authority.
 
 **iOS App Tracking Transparency**: On iOS 14.5 and later, the Application will request your permission through Apple's App Tracking Transparency framework before tracking your activity across other companies' apps and websites for advertising purposes. You may choose to allow or deny this request. Denying tracking will result in non-personalized ads.
 
@@ -93,7 +99,9 @@ The Application displays advertisements provided by AdMob and Unity Ads. These a
 
 ### Manual Deletion
 
-You can request deletion of your data at any time by contacting us at **ofsiwabayek99@gmail.com**. We will process your request within a reasonable timeframe.
+You can delete your data at any time inside the Application: open **Settings → DELETE MY DATA**. This permanently deletes your cloud game progress, your leaderboard entry, your recovery code and your anonymous account, and clears the data stored on your device.
+
+You can also request deletion by contacting us at **ofsiwabayek99@gmail.com**. We will process your request within a reasonable timeframe.
 
 ### Opt-Out
 
@@ -154,6 +162,7 @@ If you have any questions about this Privacy Policy or our data practices, pleas
 | High Scores | Yes | Cloud + Local | Yes (leaderboard) |
 | Game Progress | Yes | Cloud + Local | No |
 | Device Info | Yes | Third-party | No |
+| Advertising ID / Device IDs | Yes | Third-party (ad networks, Firebase) | No |
 | IP Address | Yes | Third-party | No |
 | Location | No | - | - |
 | Email | No | - | - |
@@ -161,4 +170,4 @@ If you have any questions about this Privacy Policy or our data practices, pleas
 
 ---
 
-*This privacy policy is effective as of February 7, 2026.*
+*This privacy policy is effective as of December 5, 2026.*
