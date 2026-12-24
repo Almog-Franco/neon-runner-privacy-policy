@@ -101,7 +101,7 @@ We store your game progress to provide the game service you requested, and proce
 
 You can delete your data at any time inside the Application: open **Settings → DELETE MY DATA**. This permanently deletes your cloud game progress, your leaderboard entry, your recovery code and your anonymous account, and clears the data stored on your device.
 
-You can also request deletion by contacting us at **ofsiwabayek99@gmail.com**. We will process your request within a reasonable timeframe.
+You can also request deletion by contacting us at **akneshios.studios@gmail.com**. We will process your request within a reasonable timeframe.
 
 ### Opt-Out
 
@@ -113,7 +113,7 @@ You can stop all collection of information by the Application by uninstalling it
 
 The Application does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age.
 
-If we discover that a child under 13 has provided personal information, we will immediately delete it from our servers. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at **ofsiwabayek99@gmail.com** so we can take appropriate action.
+If we discover that a child under 13 has provided personal information, we will immediately delete it from our servers. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at **akneshios.studios@gmail.com** so we can take appropriate action.
 
 ---
 
@@ -150,7 +150,7 @@ By using the Application, you consent to the collection and use of your informat
 
 If you have any questions about this Privacy Policy or our data practices, please contact us:
 
-**Email**: ofsiwabayek99@gmail.com
+**Email**: akneshios.studios@gmail.com
 
 ---
 
